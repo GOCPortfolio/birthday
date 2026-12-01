@@ -50,8 +50,8 @@
 <!-- ============ ENVELOPE INTRO ============ -->
 <div id="intro" class="intro" tabindex="-1" role="dialog" aria-modal="true" aria-label="Opening invitation">
   <div class="intro-bg" aria-hidden="true"></div>
-  <img class="intro-baubles" src="assets/art-baubles.webp" width="380" height="639" alt="" aria-hidden="true">
-  <img class="intro-baubles r" src="assets/art-baubles.webp" width="380" height="639" alt="" aria-hidden="true">
+  <img class="intro-baubles" src="assets/art-baubles.webp" width="380" height="433" alt="" aria-hidden="true">
+  <img class="intro-baubles r" src="assets/art-baubles.webp" width="380" height="433" alt="" aria-hidden="true">
   <button class="skip-btn" id="skipBtn" type="button">Skip</button>
 
   <div class="intro-stack">
@@ -95,37 +95,31 @@
   <main id="main" tabindex="-1">
 
   <section class="hero" id="hero" data-section="hero" aria-labelledby="heroName">
-    <div class="art-wrap art-baubles-wrap" data-par="0.04"><div class="art bauble-art" data-art="baubles" role="button" tabindex="0" aria-label="Swing the baubles"><img data-src="assets/art-baubles.webp" width="380" height="639" alt=""></div></div>
+    <div class="hero-slider" id="heroSlider" role="group" aria-roledescription="carousel" aria-label="Photos of Mrs Unwana Umah">
+      <div class="hs-slides" id="hsSlides"></div>
+      <div class="hs-shade" aria-hidden="true"></div>
+    </div>
+    <div class="art-wrap art-baubles-wrap" data-par="0.04"><div class="art bauble-art" data-art="baubles" role="button" tabindex="0" aria-label="Swing the baubles"><img data-src="assets/art-baubles.webp" width="380" height="433" alt=""></div></div>
     <div class="art-wrap art-balloons-wrap" data-par="-0.06"><div class="art float-art" data-art="balloons" role="button" tabindex="0" aria-label="Release some sparkles"><img data-src="assets/art-balloons.webp" width="380" height="667" alt=""></div></div>
     <svg class="stk s1" aria-hidden="true"><use href="#star"/></svg>
     <svg class="stk s2" aria-hidden="true"><use href="#star"/></svg>
-    <svg class="stk s3" aria-hidden="true"><use href="#star"/></svg>
 
-    <div class="hero-text">
-      <p class="eyebrow reveal">The celebration of</p>
-      <h1 class="script hero-name reveal" id="heroName"><span class="cap gold-text" data-cfg="celebrant.display">Unwana</span></h1>
+    <div class="hero-copy">
+      <div class="hs-dots" id="hsDots" aria-label="Choose a photo"></div>
+      <p class="hero-tag reveal" id="heroTag">#50YearsOfMercy</p>
+      <h1 class="script hero-name reveal" id="heroName"><span class="gold-text" data-cfg="celebrant.display">Unwana</span></h1>
       <p class="hero-full reveal" data-cfg="celebrant.full">Mrs Unwana Umah</p>
+      <div class="hero-age reveal"><span class="age-num" id="ageNum" role="img" aria-label="50 years">50</span><span class="script age-word">years of grace</span></div>
+      <p class="tagline reveal" data-cfg="theme.tagline">50 Years Of God's Mercy, Grace, Impact &amp; His Faithfulness</p>
+      <p class="one-liner reveal" data-cfg="celebrant.line">A woman of God's mercies, grace and a heart of gold.</p>
+      <ul class="tags reveal" id="tagList" aria-label="Hashtags"></ul>
     </div>
-
-    <figure class="hero-photo reveal">
-      <div class="arch"><img data-src="assets/hero.webp" width="720" height="960" alt="Mrs Unwana Umah smiling in a gold and white striped blouse in a green park"></div>
-      <span class="stamp" aria-hidden="true"><svg><use href="#star"/></svg></span>
-    </figure>
-
-    <div class="hero-age reveal">
-      <div class="age-num gold-text" id="ageNum" role="img" aria-label="50 years">50</div>
-      <p class="script age-word">years of grace</p>
-    </div>
-    <p class="tagline reveal" data-cfg="theme.tagline">50 Years Of God's Mercy, Grace, Impact &amp; His Faithfulness</p>
-    <p class="one-liner reveal" data-cfg="celebrant.line">A woman of God's mercies, grace and a heart of gold.</p>
-    <ul class="tags reveal" id="tagList" aria-label="Hashtags"></ul>
-    <div class="scroll-cue" aria-hidden="true"><span></span></div>
   </section>
 
   <!-- 2. Invitation letter -->
   <section class="sec sec-letter" id="letter" data-section="letter" aria-labelledby="letterH">
     <div class="paper-wrap reveal">
-      <div class="art bow-art" data-art="bow" role="button" tabindex="0" aria-label="Wiggle the bow"><img data-src="assets/art-bow.webp" width="420" height="420" alt=""></div>
+      <div class="art bow-art" data-art="bow" role="button" tabindex="0" aria-label="Wiggle the bow"><img data-src="assets/art-bow.webp" width="420" height="401" alt=""></div>
       <article class="paper letter">
         <p class="label">Invitation</p>
         <h2 class="script sec-title" id="letterH"><span class="gold-text">Dear guests</span></h2>
@@ -313,7 +307,7 @@
 
   <!-- 15. Footer -->
   <footer class="footer" id="footer" data-section="footer">
-    <div class="foot-cake art-wrap" data-par="0"><div class="art float-art" data-art="cake" role="button" tabindex="0" aria-label="Light up the cake"><img data-src="assets/art-cake.webp" width="520" height="528" alt="A golden birthday cake with gold balloons"></div><p class="cake-bubble script" id="cakeBubble" aria-hidden="true">Happy 50th!</p></div>
+    <div class="foot-cake art-wrap" data-par="0"><div class="art float-art" data-art="cake" role="button" tabindex="0" aria-label="Light up the cake"><img data-src="assets/art-cake.webp" width="520" height="683" alt="A golden birthday cake with gold balloons"></div><p class="cake-bubble script" id="cakeBubble" aria-hidden="true">Happy 50th!</p></div>
     <div class="monogram" aria-hidden="true"><span class="gold-text">50</span></div>
     <p class="tagline" data-cfg="theme.tagline">50 Years Of God's Mercy, Grace, Impact &amp; His Faithfulness</p>
     <ul class="tags center" id="footTags" aria-label="Hashtags"></ul>

@@ -22,6 +22,17 @@ const CONFIG = {
   },
   host: { sign: 'The Umah Family' },
 
+  // First-screen photo slider. Files live in assets/ (hs1.webp ...). pos = which part of the photo stays in view.
+  hero: {
+    interval: 5200,
+    slides: [
+      { src: 'hs1', w: 840, h: 1120, pos: '50% 6%', alt: 'Mrs Unwana Umah smiling in a gold and white striped blouse in a green park' },
+      { src: 'hs2', w: 840, h: 1120, pos: '50% 6%', alt: 'Mrs Unwana Umah in a purple dress with beaded detail' },
+      { src: 'hs3', w: 840, h: 1120, pos: '50% 8%', alt: 'Mrs Unwana Umah in an Ankara outfit beside a garden balustrade' },
+      { src: 'hs4', w: 720, h: 1080, pos: '45% 22%', alt: 'Close portrait of Mrs Unwana Umah smiling in black' }
+    ]
+  },
+
   event: {
     startISO: '2026-12-10T15:00:00+01:00',   // Africa/Lagos (WAT, UTC+1)
     durationHours: 6,
@@ -384,6 +395,26 @@ const parallax = () => pars.forEach(w => { const pr = w.parentElement.getBoundin
 let ticking = false;
 addEventListener('scroll', () => { if (ticking) return; ticking = true; requestAnimationFrame(() => { ticking = false; if (!reduce) parallax(); tl.update(); }); }, { passive: true });
 
+/* ---------- hero photo slider ---------- */
+const hero = (() => {
+  const box = $('#hsSlides'), dots = $('#hsDots'), slider = $('#heroSlider'); if (!box) return { start() {} };
+  const S = C.hero.slides; let cur = 0, timer = null, paused = false, started = false;
+  const tag = $('#heroTag'); if (tag) tag.textContent = C.theme.hashtags[0];
+  box.innerHTML = S.map((s, i) => `<div class="hs-slide" style="--pos:${esc(s.pos)}" aria-hidden="true"><img data-src="assets/${esc(s.src)}.webp" width="${s.w}" height="${s.h}" alt="${esc(s.alt)}"></div>`).join('');
+  dots.innerHTML = S.map((s, i) => `<button class="hs-dot" type="button" aria-label="Show photo ${i + 1} of ${S.length}"></button>`).join('');
+  const slides = $$('.hs-slide', box), btns = $$('.hs-dot', dots);
+  const show = i => { cur = (i + S.length) % S.length; slides.forEach((s, k) => { s.classList.toggle('on', k === cur); s.setAttribute('aria-hidden', k === cur ? 'false' : 'true'); }); btns.forEach((b, k) => b.setAttribute('aria-current', k === cur ? 'true' : 'false')); };
+  const play = () => { clearInterval(timer); if (reduce || !started) return; timer = setInterval(() => { if (!paused && !document.hidden) show(cur + 1); }, C.hero.interval); };
+  btns.forEach((b, i) => b.addEventListener('click', () => { show(i); play(); }));
+  let x0 = null;
+  slider.addEventListener('pointerdown', e => { x0 = e.clientX; paused = true; });
+  slider.addEventListener('pointerup', e => { if (x0 != null && Math.abs(e.clientX - x0) > 40) { show(cur + (e.clientX < x0 ? 1 : -1)); play(); } x0 = null; paused = false; });
+  slider.addEventListener('pointercancel', () => { x0 = null; paused = false; });
+  $('#hero').addEventListener('mouseenter', () => { paused = true; }); $('#hero').addEventListener('mouseleave', () => { paused = false; });
+  show(0); slides[0].classList.remove('on'); btns[0].setAttribute('aria-current', 'true');
+  return { start() { started = true; slides[0].classList.add('on'); play(); } };
+})();
+
 /* ---------- RSVP + wishes ---------- */
 const guest = (qs.get('guest') || '').trim().slice(0, 60);
 if (guest) { const n = $('#rName'); if (n) n.value = guest; const w = $('#wName'); if (w) w.value = guest; }
@@ -502,7 +533,7 @@ function finish() {
   if (finished) return; finished = true; timers.forEach(clearTimeout);
   intro.remove(); document.body.classList.remove('intro-on'); page.inert = false; page.removeAttribute('inert');
   window.scrollTo(0, 0);
-  startReveals(); countUp(); if (!reduce) parallax(); tl.layout && tl.layout();
+  hero.start(); startReveals(); countUp(); if (!reduce) parallax(); tl.layout && tl.layout();
   const m = $('#main'); m && m.focus({ preventScroll: true });
 }
 function fadeOut(ms) { return intro.animate([{ opacity: 1 }, { opacity: 0 }], { duration: ms, easing: 'ease', fill: 'forwards' }).finished.catch(() => {}); }
@@ -551,7 +582,7 @@ function openSequence() {
 }
 function skipIntro() { if (opened) { if (!finished) { timers.forEach(clearTimeout); fadeOut(250).then(finish); } return; } opened = true; startMusic(); loadDeferred(); fadeOut(300).then(finish); }
 
-if (qs.has('nointro')) { loadDeferred(); intro.remove(); document.body.classList.remove('intro-on'); finished = true; startReveals(); countUp(); setBtn(false); }
+if (qs.has('nointro')) { loadDeferred(); intro.remove(); document.body.classList.remove('intro-on'); finished = true; hero.start(); startReveals(); countUp(); setBtn(false); }
 else {
   page.inert = true; setBtn(false);
   $('#seal').addEventListener('click', openSequence);

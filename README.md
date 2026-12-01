@@ -36,7 +36,7 @@ The link-preview tags and the page title in `index.html` (top of the file) are p
 
 ## 4. Photos
 
-All photos are in `assets/` as `p01.webp` (full size) and `p01-sm.webp` (thumbnail). To replace one, export a new picture with the same file name (WebP, about 900 to 1400px wide for the full size, about 480px for the thumbnail). To add one, copy a line in `CONFIG.gallery`. The photo that slides out of the envelope is `assets/envelope-card.webp` (about 6:7, portrait) and the hero photo is `assets/hero.webp` (3:4).
+All photos are in `assets/` as `p01.webp` (full size) and `p01-sm.webp` (thumbnail). To replace one, export a new picture with the same file name (WebP, about 900 to 1400px wide for the full size, about 480px for the thumbnail). To add one, copy a line in `CONFIG.gallery`. The photo that slides out of the envelope is `assets/envelope-card.webp` (about 6:7, portrait). The four first-screen slider photos are `assets/hs1.webp` to `hs4.webp`, listed in `CONFIG.hero.slides` (`pos` chooses which part of the photo stays in view).
 
 The cake picture carries a faint "pngtree" watermark from its source. Swap `assets/art-cake.webp` for a clean one if you can.
 
@@ -71,7 +71,7 @@ Then run once: `python3 set-address.py https://USERNAME.github.io/REPO/`
 
 ## 8. Music
 
-`assets/music.mp3` is the track you supplied (Busy Signal, "Happy Birthday"), compressed to mono 56 kbps (about 1.3 MB). It starts when a guest taps the seal and fades in; a button top-right mutes it and remembers the choice. You said you wanted a matching Christian song: to change it, compress your licensed MP3 with
+`assets/music.mp3` is the "Happy Birthday" song you supplied, trimmed to the first 3 minutes 20 seconds (soft fade-out) and compressed to mono 48 kbps (about 1.2 MB). It starts when a guest taps the seal and fades in; a button top-right mutes it and remembers the choice. To change it, compress your own licensed MP3 with
 `ffmpeg -i song.mp3 -ac 1 -ar 32000 -b:a 56k assets/music.mp3`
 Please make sure you hold the rights to any song you publish.
 
