@@ -1,4 +1,4 @@
-# Mrs Unwana Umah | 50th Birthday Invitation Website
+# Mrs. Unwana Caleb Umah | 50th Birthday Invitation Website
 
 A long, animated, mobile-first invitation: gold envelope with wax seal, floating gold artifacts, countdown, programme with a hand-drawn winding line, photo gallery, birthday wishes, RSVP and background music.
 
@@ -26,10 +26,10 @@ The link-preview tags and the page title in `index.html` (top of the file) are p
 
 1. **Programme times after 4:00 PM.** "Dinner & Small Chops", "Cake & Toasts" and "Thanks & Farewell (9:00 PM)" are my suggestions, marked `tbc: true`. Edit `programme` in `CONFIG`.
 2. **Dress code.** I used "gold, white and peach" (your site colours). Change `dress` and the FAQ if different.
-3. **Parking.** The FAQ tells guests to call Mr Umah. Replace with real parking details.
+3. **Parking.** The FAQ tells guests to call Mr. Caleb Umah. Replace with real parking details.
 4. **City.** The address reads "No. 10, Udo Udoma Road, Uyo" (the map pin is in Uyo). Change `venue.city` if wrong.
 5. **Journey.** Only the family's opening line is used, split into three moments. Replace or extend with the real milestones.
-6. **Host line** shows "The Umah Family".
+6. **Host line** shows "Mr. Caleb Umah".
 7. **Website developer credit** (last item in `vendors`) reads "G.O.C | BrandStrategist". Delete that line if not wanted.
 8. **Known-by name** on the first screen is "Unwana".
 9. The RSVP link and web address are already filled in (`https://gocportfolio.github.io/birthday/`). Test one RSVP and one wish, and check the Apps Script is deployed with access "Anyone".
@@ -71,7 +71,7 @@ Then run once: `python3 set-address.py https://USERNAME.github.io/REPO/`
 
 ## 8. Music
 
-`assets/music.mp3` is the "Happy Birthday" song you supplied, trimmed to the first 3 minutes 20 seconds (soft fade-out) and compressed to mono 48 kbps (about 1.2 MB). It starts when a guest taps the seal and fades in; a button top-right mutes it and remembers the choice. To change it, compress your own licensed MP3 with
+`assets/music.mp3` is Ada Ehi's "Congratulations" (ft. Buchi), the track you supplied, compressed to mono 40 kbps (about 1.5 MB) with a soft fade at the start and end. It starts when a guest taps the seal and fades in; a button top-right mutes it and remembers the choice. To change it, compress your own licensed MP3 with
 `ffmpeg -i song.mp3 -ac 1 -ar 32000 -b:a 56k assets/music.mp3`
 Please make sure you hold the rights to any song you publish.
 

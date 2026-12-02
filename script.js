@@ -1,5 +1,5 @@
 /* =========================================================
-   Mrs Unwana Umah | 50th birthday invitation
+   Mrs. Unwana Caleb Umah | 50th birthday invitation
    ALL the wording and settings live in CONFIG below.
    The code underneath never needs editing.
    ========================================================= */
@@ -10,7 +10,7 @@ const CONFIG = {
 
   celebrant: {
     title: 'Mrs',
-    full: 'Mrs Unwana Umah',
+    full: 'Mrs. Unwana Caleb Umah',
     display: 'Unwana',            // name shown in big letters
     initial: 'U',
     age: 50,
@@ -20,16 +20,16 @@ const CONFIG = {
     tagline: "50 Years Of God's Mercy, Grace, Impact & His Faithfulness",
     hashtags: ['#50YearsOfMercy', '#Grace', '#Impact', '#Faithfulness', '#UnwanaUmah']
   },
-  host: { sign: 'The Umah Family' },
+  host: { sign: 'Mr. Caleb Umah' },
 
   // First-screen photo slider. Files live in assets/ (hs1.webp ...). pos = which part of the photo stays in view.
   hero: {
     interval: 5200,
     slides: [
-      { src: 'hs1', w: 840, h: 1120, pos: '50% 6%', alt: 'Mrs Unwana Umah smiling in a gold and white striped blouse in a green park' },
-      { src: 'hs2', w: 840, h: 1120, pos: '50% 6%', alt: 'Mrs Unwana Umah in a purple dress with beaded detail' },
-      { src: 'hs3', w: 840, h: 1120, pos: '50% 8%', alt: 'Mrs Unwana Umah in an Ankara outfit beside a garden balustrade' },
-      { src: 'hs4', w: 720, h: 1080, pos: '45% 22%', alt: 'Close portrait of Mrs Unwana Umah smiling in black' }
+      { src: 'hs1', w: 840, h: 1120, pos: '50% 6%', alt: 'Mrs. Unwana Caleb Umah smiling in a gold and white striped blouse in a green park' },
+      { src: 'hs2', w: 840, h: 1120, pos: '50% 6%', alt: 'Mrs. Unwana Caleb Umah in a purple dress with beaded detail' },
+      { src: 'hs3', w: 840, h: 1120, pos: '50% 8%', alt: 'Mrs. Unwana Caleb Umah in an Ankara outfit beside a garden balustrade' },
+      { src: 'hs4', w: 720, h: 1080, pos: '45% 22%', alt: 'Close portrait of Mrs. Unwana Caleb Umah smiling in black' }
     ]
   },
 
@@ -37,7 +37,8 @@ const CONFIG = {
     startISO: '2026-12-10T15:00:00+01:00',   // Africa/Lagos (WAT, UTC+1)
     durationHours: 6,
     timeZone: 'Africa/Lagos',
-    title: "Mrs Unwana Umah's 50th Birthday Celebration",
+    title: "Mrs. Unwana Caleb Umah's 50th Birthday Celebration",
+    timeNote: 'Red carpet',
     rsvpDeadline: 'Wednesday, 9 December 2026'
   },
 
@@ -52,7 +53,7 @@ const CONFIG = {
   },
 
   letter: {
-    body: "With hearts full of gratitude, the Umah family warmly invites you to celebrate 50 years of God's mercy, grace, impact and faithfulness in the life of Mrs Unwana Umah. Join us on {date} at {venue} for an afternoon of joy and celebration.",
+    body: "With hearts full of gratitude, Mr. Caleb Umah and family warmly invite you to celebrate 50 years of God's mercy, grace, impact and faithfulness in the life of Mrs. Unwana Caleb Umah. Join us on {date} at {venue} for an afternoon of joy and celebration.",
     soft: 'An afternoon to spend with the people closest to her heart.'
   },
 
@@ -78,17 +79,18 @@ const CONFIG = {
 
   // Gallery: file ids live in assets/ (p03.webp full, p03-sm.webp thumbnail). w/h are the thumbnail size.
   gallery: [
-    { id: 'p03', w: 480, h: 640, alt: 'Mrs Unwana Umah smiling in a gold and white striped blouse', cap: 'Radiant in gold' },
-    { id: 'p01', w: 480, h: 640, alt: 'Mrs Unwana Umah in a purple dress with beaded detail', cap: 'Grace in purple' },
-    { id: 'p05', w: 480, h: 720, alt: 'Close portrait of Mrs Unwana Umah in black', cap: 'That smile' },
-    { id: 'p04', w: 480, h: 640, alt: 'Mrs Unwana Umah in an Ankara outfit beside a garden balustrade', cap: 'Garden elegance' },
-    { id: 'p02', w: 480, h: 720, alt: 'Mrs Unwana Umah standing by a green plant in a black dress', cap: 'Quietly confident' },
-    { id: 'p07', w: 480, h: 640, alt: 'Mrs Unwana Umah in a green and orange Ankara outfit', cap: 'Celebration in colour' },
-    { id: 'p08', w: 480, h: 720, alt: 'Mrs Unwana Umah seated at her desk with a laptop', cap: 'At her desk' },
-    { id: 'p06', w: 480, h: 640, alt: 'Mrs Unwana Umah in a striped blouse on a sunny afternoon', cap: 'Sunny afternoon' },
-    { id: 'p09', w: 480, h: 999, alt: 'Mrs Unwana Umah beaming in Ankara', cap: 'Joyful' },
-    { id: 'p10', w: 480, h: 720, alt: 'Mrs Unwana Umah at her desk, looking up from her laptop', cap: 'Poised' },
-    { id: 'p11', w: 480, h: 1076, alt: 'Mrs Unwana Umah smiling in a gold and white striped blouse', cap: 'Smiling always' }
+    { id: 'p03', w: 480, h: 640, alt: 'Mrs. Unwana Caleb Umah smiling in a gold and white striped blouse', cap: 'Radiant in gold' },
+    { id: 'p01', w: 480, h: 640, alt: 'Mrs. Unwana Caleb Umah in a purple dress with beaded detail', cap: 'Grace in purple' },
+    { id: 'p05', w: 480, h: 720, alt: 'Close portrait of Mrs. Unwana Caleb Umah in black', cap: 'That smile' },
+    { id: 'p04', w: 480, h: 640, alt: 'Mrs. Unwana Caleb Umah in an Ankara outfit beside a garden balustrade', cap: 'Garden elegance' },
+    { id: 'p02', w: 480, h: 720, alt: 'Mrs. Unwana Caleb Umah standing by a green plant in a black dress', cap: 'Quietly confident' },
+    { id: 'p07', w: 480, h: 640, alt: 'Mrs. Unwana Caleb Umah in a green and orange Ankara outfit', cap: 'Celebration in colour' },
+    { id: 'p08', w: 480, h: 720, alt: 'Mrs. Unwana Caleb Umah seated at her desk with a laptop', cap: 'At her desk' },
+    { id: 'p06', w: 480, h: 640, alt: 'Mrs. Unwana Caleb Umah in a striped blouse on a sunny afternoon', cap: 'Sunny afternoon' },
+    { id: 'p09', w: 480, h: 999, alt: 'Mrs. Unwana Caleb Umah beaming in Ankara', cap: 'Joyful' },
+    { id: 'p10', w: 480, h: 720, alt: 'Mrs. Unwana Caleb Umah at her desk, looking up from her laptop', cap: 'Poised' },
+    { id: 'p11', w: 480, h: 1076, alt: 'Mrs. Unwana Caleb Umah smiling in a gold and white striped blouse', cap: 'Smiling always' },
+    { id: 'p12', w: 480, h: 720, alt: 'Mrs. Unwana Caleb Umah smiling beside a green plant in a black dress', cap: 'Heart of gold' }
   ],
 
   dress: {
@@ -101,13 +103,13 @@ const CONFIG = {
     ]
   },
 
-  wishes: { enabled: true, intro: 'Write a short message for Mrs Umah. It goes straight to her.' },
+  wishes: { enabled: true, intro: 'Write a short message for Mrs. Unwana Caleb Umah. It goes straight to her.' },
 
   rsvp: {
     endpoint: 'https://script.google.com/macros/s/AKfycbwTqqv-Wzcf-JwdBeTjLQC-8g1KR5_CgdjifFVIKXT4cfz64vJwrHW8NA5j14urksLrqg/exec',            // paste your Google Apps Script Web App URL here (see README)
     callNumber: '08036737296',
     whatsapp: '2348036737296',   // international format, no +
-    contactName: 'Mr Umah',
+    contactName: 'Mr. Caleb Umah',
     maxGuests: 10
   },
 
@@ -119,8 +121,8 @@ const CONFIG = {
     { q: 'When does the venue open?', a: 'The venue opens at 3:00 PM for the red carpet. The main event starts at 4:00 PM.' },
     { q: 'What should I wear?', a: 'Please dress elegantly, in shades of gold, white and peach.' },
     { q: 'Is this an open invitation?', a: 'No. This is a private celebration by invitation, and a guest list is in use. Kindly RSVP by Wednesday, 9 December 2026.' },
-    { q: 'Where can I park?', a: 'For parking and arrival guidance, please call or WhatsApp Mr Umah on 08036737296.' },
-    { q: 'Who do I contact?', a: 'Mr Umah is the contact person. Call or WhatsApp 08036737296.' }
+    { q: 'Where can I park?', a: 'For parking and arrival guidance, please call or WhatsApp Mr. Caleb Umah on 08036737296.' },
+    { q: 'Who do I contact?', a: 'Mr. Caleb Umah is the contact person. Call or WhatsApp 08036737296.' }
   ],
 
   vendors: [
@@ -136,7 +138,7 @@ const CONFIG = {
   ],
 
   footer: { thanks: "We can't wait to celebrate with you.", photoCredit: 'Photography: Andee Signature' },
-  share: { text: "You are invited to celebrate 50 Years of God's Mercy with Mrs Unwana Umah. {date}, {time}, {venue}." },
+  share: { text: "You are invited to celebrate 50 Years of God's Mercy with Mrs. Unwana Caleb Umah. {date}, {time}, {venue}." },
 
   music: { src: 'assets/music.mp3', volume: 0.5, storageKey: 'umah50-muted' },
 
@@ -181,7 +183,7 @@ const fill = s => s.replace('{date}', dateLong).replace('{time}', timeLabel).rep
 
 const view = {
   celebrant: C.celebrant, theme: C.theme, host: C.host, footer: C.footer, dress: C.dress, gifts: C.gifts,
-  event: { ...C.event, dateLong, dateShort, timeLabel, weekday: dp.weekday },
+  event: { ...C.event, dateLong, dateShort, dateCompact: `${dps.day} ${dps.month} ${dps.year}`, timeLabel, weekday: dp.weekday },
   venue: { ...C.venue, addressFull: addrFull },
   letter: C.letter, wishes: C.wishes
 };
@@ -189,6 +191,9 @@ $$('[data-cfg]').forEach(n => {
   const v = n.dataset.cfg.split('.').reduce((o, k) => (o == null ? o : o[k]), view);
   if (v != null && v !== '') n.textContent = v; else if (v === '') n.remove();
 });
+
+/* big first letter on gold headings (kept inside the padded gold box so tall script letters are never cut) */
+$$('.sec-title .gold-text,.hero-name .gold-text,.intro-title .gold-text').forEach(n => { const t = n.textContent.trim(); if (t) n.innerHTML = '<span class="cap">' + esc(t[0]) + '</span>' + esc(t.slice(1)); });
 
 /* ---------- sections on / off ---------- */
 $$('[data-section]').forEach(n => { if (C.sections[n.dataset.section] === false) n.remove(); });
@@ -222,7 +227,7 @@ const tagHtml = C.theme.hashtags.map(h => `<li>${esc(h)}</li>`).join('');
 $('#tagList') && ($('#tagList').innerHTML = tagHtml);
 $('#footTags') && ($('#footTags').innerHTML = tagHtml);
 $('#letterBody') && ($('#letterBody').textContent = fill(C.letter.body));
-$('#rsvpIntro') && ($('#rsvpIntro').textContent = `Kindly let us know if you will be joining us by ${C.event.rsvpDeadline}.`);
+$('#rsvpIntro') && ($('#rsvpIntro').textContent = `Kindly let us know if you will be joining us by ${C.event.rsvpDeadline}. Your reply goes to ${C.rsvp.contactName}.`);
 $('#photoCredit') && ($('#photoCredit').textContent = C.footer.photoCredit || '');
 if ($('#gcalBtn')) $('#gcalBtn').href = gcalUrl();
 $('#icsBtn') && $('#icsBtn').addEventListener('click', downloadIcs);
@@ -376,6 +381,20 @@ function burst(x, y, n = 16) {
       { duration: 900 + Math.random() * 700, easing: 'cubic-bezier(.2,.7,.4,1)' }).onfinish = () => p.remove();
   }
 }
+function celebrate(gentle) {
+  if (reduce) return;
+  const W = innerWidth, H = innerHeight;
+  [[.2, .34], [.5, .26], [.8, .34], [.35, .6], [.65, .6]].slice(0, gentle ? 2 : 5).forEach((p, i) => setTimeout(() => burst(W * p[0], H * p[1], gentle ? 20 : 38), i * 230));
+  try { navigator.vibrate && navigator.vibrate(gentle ? 20 : [40, 40, 60]); } catch (e) {}
+  if (gentle) return;
+  const cols = ['#E8CF8F', '#C9A24B', '#F4C6A4', '#FBEBB5', '#ffffff', '#E6A27C'];
+  for (let i = 0; i < 90; i++) {
+    const p = el('i', 'conf'), w = 6 + Math.random() * 7; p.style.cssText = `width:${w}px;height:${w * (Math.random() > .5 ? 1 : 1.8)}px;background:${cols[i % cols.length]};${i % 4 === 0 ? 'border-radius:50%' : ''}`; layer.appendChild(p);
+    const x = Math.random() * W, sway = (Math.random() - .5) * 140;
+    p.animate([{ transform: `translate(${x}px,-30px) rotate(0deg)`, opacity: 1 }, { transform: `translate(${x + sway}px,${H * .5}px) rotate(${Math.random() * 360}deg)`, opacity: 1, offset: .55 }, { transform: `translate(${x + sway * 1.4}px,${H + 30}px) rotate(${360 + Math.random() * 360}deg)`, opacity: .9 }],
+      { duration: 2400 + Math.random() * 1800, delay: Math.random() * 1000, easing: 'cubic-bezier(.3,.2,.6,1)', fill: 'backwards' }).onfinish = () => p.remove();
+  }
+}
 $$('.art').forEach(a => {
   const kind = a.dataset.art;
   const act = () => {
@@ -455,7 +474,7 @@ const fallbackMsg = `Online replies are not switched on yet. Please tap "RSVP on
     $('#doneTitle').textContent = yes ? `See you there, ${first}!` : `We will miss you, ${first}`;
     $('#doneText').textContent = yes ? `${dateLong}, ${timeLabel} at ${C.venue.name}.` : 'Thank you for letting us know. You will be in our hearts.';
     const b = $('#doneCal'); b.hidden = !yes; b.onclick = downloadIcs;
-    if (yes) burst(innerWidth / 2, innerHeight / 2, 30);
+    celebrate(!yes);
     box.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
   }
 })();
@@ -475,7 +494,7 @@ const fallbackMsg = `Online replies are not switched on yet. Please tap "RSVP on
     f.hidden = true; $('#wishThanks').hidden = false;
     $('#wishThanksTitle').textContent = `Thank you, ${d.name.trim().split(/\s+/)[0]}`;
     $('#wishThanksText').textContent = d.wishes.trim();
-    burst(innerWidth / 2, innerHeight / 2, 24);
+    celebrate(false);
   });
 })();
 
