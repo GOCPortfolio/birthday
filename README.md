@@ -71,7 +71,7 @@ Then run once: `python3 set-address.py https://USERNAME.github.io/REPO/`
 
 ## 8. Music
 
-`assets/music.mp3` is Ada Ehi's "Congratulations" (ft. Buchi), the track you supplied, compressed to mono 40 kbps (about 1.5 MB) with a soft fade at the start and end. It starts when a guest taps the seal and fades in; a button top-right mutes it and remembers the choice. To change it, compress your own licensed MP3 with
+`assets/music.mp3` is the "Happy Birthday" track you supplied, compressed to mono 40 kbps (about 1.7 MB) with a soft fade at the start and end. It starts when a guest taps the seal and fades in; a button top-right mutes it and remembers the choice. To change it, compress your own licensed MP3 with
 `ffmpeg -i song.mp3 -ac 1 -ar 32000 -b:a 56k assets/music.mp3`
 Please make sure you hold the rights to any song you publish.
 

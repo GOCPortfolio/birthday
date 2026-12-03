@@ -90,7 +90,9 @@ const CONFIG = {
     { id: 'p09', w: 480, h: 999, alt: 'Mrs. Unwana Caleb Umah beaming in Ankara', cap: 'Joyful' },
     { id: 'p10', w: 480, h: 720, alt: 'Mrs. Unwana Caleb Umah at her desk, looking up from her laptop', cap: 'Poised' },
     { id: 'p11', w: 480, h: 1076, alt: 'Mrs. Unwana Caleb Umah smiling in a gold and white striped blouse', cap: 'Smiling always' },
-    { id: 'p12', w: 480, h: 720, alt: 'Mrs. Unwana Caleb Umah smiling beside a green plant in a black dress', cap: 'Heart of gold' }
+    { id: 'p12', w: 480, h: 640, alt: 'Mrs. Unwana Caleb Umah in a white ruffled blouse with a gold necklace', cap: 'Heart of gold' },
+    { id: 'p13', w: 480, h: 640, alt: 'Close portrait of Mrs. Unwana Caleb Umah in a white ruffled blouse and glasses', cap: 'Gentle grace' },
+    { id: 'p14', w: 480, h: 640, alt: 'Mrs. Unwana Caleb Umah in a burnt orange top with a gold necklace', cap: 'Warm and bright' }
   ],
 
   dress: {
